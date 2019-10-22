@@ -12,9 +12,3 @@ Welcome to the openauto wiki!
 8. [Enable visibility of mouse pointer for Raspbbery PI](https://github.com/f1xpl/openauto/wiki/Enable-visibility-of-mouse-pointer-for-Raspberry-PI-3)
 9. [Shutdown Raspberry PI 3 when phone is being disconnecting](https://github.com/f1xpl/openauto/wiki/Shutdown-Raspberry-PI-3-when-phone-is-being-disconnecting)
 10. [Troubleshoot issues with USB microphone](https://github.com/f1xpl/openauto/issues/68)
-
-## Others
-
-[Arch Linux build scripts](https://github.com/f1xpl/openauto/issues/19)
-
-[Gentoo ebuild](https://github.com/f1xpl/openauto/issues/99)
