@@ -20,4 +20,8 @@ Features:
 
 ![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_widescreen_home.png)
 
+![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/39_openauto_widescreen1.png)
+
 ![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_home_night.png)
+
+![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_sport2_dashboard.png)
