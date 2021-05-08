@@ -1,4 +1,4 @@
-OpenAuto Pro is extended version of OpenAuto open source project. Pro version provides deeper integration with the Raspbian OS what allows to turn your Raspberry PI into complete head unit solution ready to retrofit your vehicle. It is easy to extend functionalities of OpenAuto Pro by installing favorite apps and add it to the launcher menu.
+OpenAuto Pro is extended version of OpenAuto open source project. Pro version provides deeper integration with the Raspbian OS what allows to turn your Raspberry PI into complete head unit solution ready to retrofit your vehicle.
 
 ![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_widescreen_home.png)
 
