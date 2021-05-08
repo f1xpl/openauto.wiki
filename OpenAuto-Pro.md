@@ -9,7 +9,7 @@ OpenAuto Pro is distributed as a SD Card image so you do not need to compile any
 Features:
 * Easy installation
 * Android Auto (Wireless and Wired)
-* Apple CarPlay (via Carlinkit CPC200-Autokit dongle)
+* Apple CarPlay (Wireless and Wired via Carlinkit CPC200-Autokit dongle)
 * Phone mirroring
 * OBD-II support (via ELM327)
 * Rear camera
