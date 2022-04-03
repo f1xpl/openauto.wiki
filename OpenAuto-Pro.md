@@ -6,6 +6,7 @@ Features:
 * Easy installation
 * Android Auto (Wireless and Wired)
 * Apple CarPlay (Wireless and Wired via Carlinkit CPC200-Autokit dongle)
+* FM Radio
 * Phone mirroring
 * OBD-II support (via ELM327)
 * Rear camera
@@ -16,12 +17,21 @@ Features:
 * Custom themes (colors, wallpapers, font size)
 * Widescreen mode
 * Support of Rotary Encoders, GPIO buttons, PAJ7620U2 gesture sensor
+* API support
 * ...and much more!
 
-![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_widescreen_home.png)
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_widescreen_main_navi-1030x386.png)
 
-![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/39_openauto_widescreen1.png)
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_widescreen_obd_navi-1030x386.png)
 
-![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_home_night.png)
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_widescreen_music_call-1030x386.png)
 
-![OpenAuto Pro](https://bluewavestudio.io/images/virtuemart/product/openauto_sport2_dashboard.png)
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_widescreen_obd_music-1030x386.png)
+
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_main-1030x526.png)
+
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_obd_sport_2_dashboard-1030x526.png)
+
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_pair_device-1030x526.png)
+
+![OpenAuto Pro](https://bluewavestudio.io/wp-content/uploads/2021/03/openauto_pro_paired_devices-1030x526.png)
